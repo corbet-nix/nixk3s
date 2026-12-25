@@ -661,7 +661,7 @@ Probe budgets (`<name>.probes.<kind>`):
 
 ```nix
 {
-  inputs.nixk3s.url = "git+https://git.corbet.ch/corbet-nix/nixk3s-corbet-ch.git";
+  inputs.nixk3s.url = "git+https://git.corbet.ch/corbet-nix/nixk3s.git";
 
   outputs = { self, nixpkgs, nixk3s, ... }:
     let
@@ -688,7 +688,7 @@ Probe budgets (`<name>.probes.<kind>`):
 
 ```nix
 {
-  inputs.nixk3s.url = "git+https://git.corbet.ch/corbet-nix/nixk3s-corbet-ch.git";
+  inputs.nixk3s.url = "git+https://git.corbet.ch/corbet-nix/nixk3s.git";
   inputs.nixidy.url = "github:arnarg/nixidy";
 
   outputs = { self, nixpkgs, nixidy, nixk3s, ... }:
